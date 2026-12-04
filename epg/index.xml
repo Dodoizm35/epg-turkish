@@ -44,15 +44,15 @@
     <title lang="tr">Boluspor - E. Erokspor</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261204171500 +0000" stop="20261204185800 +0000" channel="beinsports2.tr">
+  <programme start="20261204171500 +0000" stop="20261204185600 +0000" channel="beinsports2.tr">
     <title lang="tr">A. Keçiörengücü - Kayserispor</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261204185900 +0000" stop="20261204191100 +0000" channel="beinsports2.tr">
+  <programme start="20261204185700 +0000" stop="20261204191000 +0000" channel="beinsports2.tr">
     <title lang="tr">TFF 1.Lig Haftanın Golleri</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261204191200 +0000" stop="20261204193800 +0000" channel="beinsports2.tr">
+  <programme start="20261204191100 +0000" stop="20261204193800 +0000" channel="beinsports2.tr">
     <title lang="tr">Ligue 1 Preview</title>
     <category lang="tr">Sports</category>
   </programme>
@@ -188,20 +188,24 @@
     <title lang="tr">Formula 1 Qatar GP Özet</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261204150000 +0000" stop="20261204160100 +0000" channel="beinsports4.tr">
+  <programme start="20261204150000 +0000" stop="20261204155200 +0000" channel="beinsports4.tr">
     <title lang="tr">Formula 2 Abu Dhabi</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261204160200 +0000" stop="20261204170300 +0000" channel="beinsports4.tr">
+  <programme start="20261204155300 +0000" stop="20261204164400 +0000" channel="beinsports4.tr">
     <title lang="tr">Formula 2 Abu Dhabi</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261204170400 +0000" stop="20261204181500 +0000" channel="beinsports4.tr">
+  <programme start="20261204164500 +0000" stop="20261204175900 +0000" channel="beinsports4.tr">
     <title lang="tr">Formula 1 Abu Dhabi GP</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261204181600 +0000" stop="20261204192900 +0000" channel="beinsports4.tr">
+  <programme start="20261204180000 +0000" stop="20261204191400 +0000" channel="beinsports4.tr">
     <title lang="tr">Formula 1 Abu Dhabi GP</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261204191500 +0000" stop="20261204192900 +0000" channel="beinsports4.tr">
+    <title lang="tr">Formula 1 Qatar GP Özet</title>
     <category lang="tr">Sports</category>
   </programme>
   <programme start="20261204193000 +0000" stop="20261204200900 +0000" channel="beinsports4.tr">
