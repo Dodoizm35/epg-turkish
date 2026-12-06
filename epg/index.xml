@@ -16,240 +16,180 @@
     <icon src="https://i.imgur.com/mMDwBQ4.png" />
   </channel>
 
-  <programme start="20261205044500 +0000" stop="20261205062900 +0000" channel="beinsports2.tr">
-    <title lang="tr">Sivasspor - Bodrum FK</title>
+  <programme start="20261206040000 +0000" stop="20261206054400 +0000" channel="beinsports2.tr">
+    <title lang="tr">A. Keçiörengücü - Kayserispor</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205063000 +0000" stop="20261205064400 +0000" channel="beinsports2.tr">
-    <title lang="tr">TFF 1.Lig Haftanın Golleri</title>
+  <programme start="20261206054500 +0000" stop="20261206072900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Manisa FK - Bandırmaspor</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205064500 +0000" stop="20261205082900 +0000" channel="beinsports2.tr">
-    <title lang="tr">Vanspor FK - Bursaspor</title>
+  <programme start="20261206073000 +0000" stop="20261206091600 +0000" channel="beinsports2.tr">
+    <title lang="tr">İstanbulspor - Ümraniyespor</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205083000 +0000" stop="20261205084400 +0000" channel="beinsports2.tr">
-    <title lang="tr">TFF 1.Lig Haftanın Golleri</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205084500 +0000" stop="20261205102900 +0000" channel="beinsports2.tr">
-    <title lang="tr">Muğlaspor - Mardin 1969</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205103000 +0000" stop="20261205104400 +0000" channel="beinsports2.tr">
-    <title lang="tr">TFF 1.Lig Haftanın Golleri</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205104500 +0000" stop="20261205122900 +0000" channel="beinsports2.tr">
-    <title lang="tr">Pendikspor - Igdır FK</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205123000 +0000" stop="20261205124400 +0000" channel="beinsports2.tr">
-    <title lang="tr">TFF 1.Lig Haftanın Golleri</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205124500 +0000" stop="20261205134400 +0000" channel="beinsports2.tr">
-    <title lang="tr">Gamer</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205134500 +0000" stop="20261205141400 +0000" channel="beinsports2.tr">
-    <title lang="tr">Kasımpaşa - Göztepe</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205141500 +0000" stop="20261205144900 +0000" channel="beinsports2.tr">
-    <title lang="tr">Başakşehir - Fenerbahçe</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205145000 +0000" stop="20261205145900 +0000" channel="beinsports2.tr">
-    <title lang="tr">Maç Önü</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205165900 +0000" channel="beinsports2.tr">
-    <title lang="tr">Bournemouth - Hull City</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205172800 +0000" channel="beinsports2.tr">
-    <title lang="tr">Toulouse - PSG</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205172900 +0000" stop="20261205175400 +0000" channel="beinsports2.tr">
-    <title lang="tr">Sporting CP - Maritimo</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205175500 +0000" stop="20261205175900 +0000" channel="beinsports2.tr">
-    <title lang="tr">Maç Önü</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205180000 +0000" stop="20261205195900 +0000" channel="beinsports2.tr">
-    <title lang="tr">Santa Clara - Porto</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205200000 +0000" stop="20261205204400 +0000" channel="beinsports2.tr">
+  <programme start="20261206091700 +0000" stop="20261206100400 +0000" channel="beinsports2.tr">
     <title lang="tr">Süper Lig Maç Özetleri</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205204500 +0000" stop="20261205224500 +0000" channel="beinsports2.tr">
+  <programme start="20261206100500 +0000" stop="20261206102900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Maç Başlıyor</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206123400 +0000" channel="beinsports2.tr">
+    <title lang="tr">Erzurumspor FK - Kocaelispor</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206123500 +0000" stop="20261206125900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Maç Başlıyor</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206145900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Gençlerbirliği - Eyüpspor</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206153900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Maç Sonu</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206154000 +0000" stop="20261206155900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Maç Başlıyor</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206175900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Bursaspor - Boluspor</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206183100 +0000" channel="beinsports2.tr">
+    <title lang="tr">Maç Sonu</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206183200 +0000" stop="20261206184400 +0000" channel="beinsports2.tr">
+    <title lang="tr">1 Yıldız 10 Gol</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206184500 +0000" stop="20261206202900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Kayserispor - Bodrum FK</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206203000 +0000" stop="20261206223000 +0000" channel="beinsports2.tr">
     <title lang="tr">TFF 1.Lig Maç Özetleri</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205054400 +0000" channel="beinsports3.tr">
-    <title lang="tr">Bournemouth - Brighton</title>
+  <programme start="20261206050000 +0000" stop="20261206064400 +0000" channel="beinsports3.tr">
+    <title lang="tr">Leeds - Ipswich</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205054500 +0000" stop="20261205072900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Brentford - Arsenal</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205073000 +0000" stop="20261205091400 +0000" channel="beinsports3.tr">
-    <title lang="tr">Newcastle - Man Utd</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205091500 +0000" stop="20261205105900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Tottenham - Fulham</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205110000 +0000" stop="20261205112900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Premier League Preview</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205113000 +0000" stop="20261205121900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Premier League Hafta Sonu</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205122000 +0000" stop="20261205122900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Maç Önü</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205123000 +0000" stop="20261205142900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Chelsea - Liverpool</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205143000 +0000" stop="20261205144900 +0000" channel="beinsports3.tr">
-    <title lang="tr">PL Managers Daily Routines</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205145000 +0000" stop="20261205145900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Maç Önü</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205171900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Man Utd - Coventry</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205172000 +0000" stop="20261205172900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Maç Önü</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205173000 +0000" stop="20261205194900 +0000" channel="beinsports3.tr">
+  <programme start="20261206064500 +0000" stop="20261206082900 +0000" channel="beinsports3.tr">
     <title lang="tr">Nott&#x27;m Forest - Brighton</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205195000 +0000" stop="20261205195900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Maç Önü</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="beinsports3.tr">
+  <programme start="20261206083000 +0000" stop="20261206101400 +0000" channel="beinsports3.tr">
     <title lang="tr">Brentford - Man City</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205023000 +0000" stop="20261205024400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Formula 1 Qatar GP Özet</title>
+  <programme start="20261206101500 +0000" stop="20261206115900 +0000" channel="beinsports3.tr">
+    <title lang="tr">Chelsea - Liverpool</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205024500 +0000" stop="20261205031400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Fastzone</title>
+  <programme start="20261206120000 +0000" stop="20261206134900 +0000" channel="beinsports3.tr">
+    <title lang="tr">Bournemouth - Hull City</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205031500 +0000" stop="20261205041400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Ferrari Challenge Europe</title>
+  <programme start="20261206135000 +0000" stop="20261206135900 +0000" channel="beinsports3.tr">
+    <title lang="tr">Maç Önü</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205041500 +0000" stop="20261205060100 +0000" channel="beinsports4.tr">
-    <title lang="tr">Sporting CP - Maritimo</title>
+  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="beinsports3.tr">
+    <title lang="tr">Newcastle - Sunderland</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205060200 +0000" stop="20261205074400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Toulouse - PSG</title>
+  <programme start="20261206160100 +0000" stop="20261206161900 +0000" channel="beinsports3.tr">
+    <title lang="tr">PL Managers Daily Routines</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205074500 +0000" stop="20261205085900 +0000" channel="beinsports4.tr">
+  <programme start="20261206162000 +0000" stop="20261206162900 +0000" channel="beinsports3.tr">
+    <title lang="tr">Maç Önü</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206163000 +0000" stop="20261206184400 +0000" channel="beinsports3.tr">
+    <title lang="tr">Tottenham - Arsenal</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206184500 +0000" stop="20261206193800 +0000" channel="beinsports3.tr">
+    <title lang="tr">Premier League Maç Özetleri</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206193900 +0000" stop="20261206194400 +0000" channel="beinsports3.tr">
+    <title lang="tr">Maç Önü</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206194500 +0000" stop="20261206214500 +0000" channel="beinsports3.tr">
+    <title lang="tr">Marseille - Nice</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206044400 +0000" channel="beinsports4.tr">
+    <title lang="tr">Nacional - Benfica</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206044500 +0000" stop="20261206063100 +0000" channel="beinsports4.tr">
+    <title lang="tr">Santa Clara - Porto</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206063200 +0000" stop="20261206074400 +0000" channel="beinsports4.tr">
     <title lang="tr">Formula 1 Abu Dhabi GP</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205090000 +0000" stop="20261205102400 +0000" channel="beinsports4.tr">
+  <programme start="20261206074500 +0000" stop="20261206090900 +0000" channel="beinsports4.tr">
     <title lang="tr">Formula 1 Abu Dhabi GP</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205102500 +0000" stop="20261205102900 +0000" channel="beinsports4.tr">
+  <programme start="20261206091000 +0000" stop="20261206091400 +0000" channel="beinsports4.tr">
     <title lang="tr">Yarış Başlıyor</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205103000 +0000" stop="20261205114400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Formula 1 Abu Dhabi GP</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205114500 +0000" stop="20261205120900 +0000" channel="beinsports4.tr">
-    <title lang="tr">Chasing The Dream</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205121000 +0000" stop="20261205121400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Yarış Başlıyor</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205121500 +0000" stop="20261205132900 +0000" channel="beinsports4.tr">
+  <programme start="20261206091500 +0000" stop="20261206103100 +0000" channel="beinsports4.tr">
     <title lang="tr">Formula 2 Abu Dhabi</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205133000 +0000" stop="20261205134900 +0000" channel="beinsports4.tr">
+  <programme start="20261206103200 +0000" stop="20261206104500 +0000" channel="beinsports4.tr">
     <title lang="tr">Formula 1 Qatar GP Özet</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205135000 +0000" stop="20261205135900 +0000" channel="beinsports4.tr">
+  <programme start="20261206104600 +0000" stop="20261206105900 +0000" channel="beinsports4.tr">
+    <title lang="tr">Chasing The Dream</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206112900 +0000" channel="beinsports4.tr">
+    <title lang="tr">F2 : Where F1 Stars Are Made</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206124900 +0000" channel="beinsports4.tr">
+    <title lang="tr">Start Line</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261206125000 +0000" stop="20261206125900 +0000" channel="beinsports4.tr">
     <title lang="tr">Yarış Başlıyor</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205140000 +0000" stop="20261205151400 +0000" channel="beinsports4.tr">
+  <programme start="20261206130000 +0000" stop="20261206151400 +0000" channel="beinsports4.tr">
     <title lang="tr">Formula 1 Abu Dhabi GP</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205151500 +0000" stop="20261205152900 +0000" channel="beinsports4.tr">
-    <title lang="tr">Chasing The Dream</title>
+  <programme start="20261206151500 +0000" stop="20261206164400 +0000" channel="beinsports4.tr">
+    <title lang="tr">Finish Line</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205153000 +0000" stop="20261205154400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Chasing The Dream</title>
+  <programme start="20261206164500 +0000" stop="20261206190100 +0000" channel="beinsports4.tr">
+    <title lang="tr">Formula 1 Abu Dhabi GP</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205154500 +0000" stop="20261205160800 +0000" channel="beinsports4.tr">
-    <title lang="tr">Ligue 1 Preview</title>
+  <programme start="20261206190200 +0000" stop="20261206202900 +0000" channel="beinsports4.tr">
+    <title lang="tr">Finish Line</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261205160900 +0000" stop="20261205161400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Maç Önü</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205161500 +0000" stop="20261205181400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Lille - Auxerre</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205181500 +0000" stop="20261205184400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Toulouse - PSG</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205184500 +0000" stop="20261205191200 +0000" channel="beinsports4.tr">
-    <title lang="tr">This is Paris</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205191300 +0000" stop="20261205193800 +0000" channel="beinsports4.tr">
-    <title lang="tr">Ligue 1 Show</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205193900 +0000" stop="20261205194400 +0000" channel="beinsports4.tr">
-    <title lang="tr">Maç Önü</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261205194500 +0000" stop="20261205214500 +0000" channel="beinsports4.tr">
-    <title lang="tr">Monaco - Angers</title>
+  <programme start="20261206203000 +0000" stop="20261206223000 +0000" channel="beinsports4.tr">
+    <title lang="tr">Formula 2 Abu Dhabi</title>
     <category lang="tr">Sports</category>
   </programme>
 </tv>
