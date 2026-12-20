@@ -56,27 +56,31 @@
     <title lang="tr">Igdır FK - Vanspor FK</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220151400 +0000" channel="beinsports2.tr">
+  <programme start="20261220150000 +0000" stop="20261220150100 +0000" channel="beinsports2.tr">
     <title lang="tr">1 Yıldız 10 Gol</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261220151500 +0000" stop="20261220154400 +0000" channel="beinsports2.tr">
+  <programme start="20261220150200 +0000" stop="20261220151500 +0000" channel="beinsports2.tr">
+    <title lang="tr">1 Yıldız 10 Gol</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261220151600 +0000" stop="20261220154500 +0000" channel="beinsports2.tr">
     <title lang="tr">Beşiktaş - Rizespor</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261220154500 +0000" stop="20261220155900 +0000" channel="beinsports2.tr">
+  <programme start="20261220154600 +0000" stop="20261220160000 +0000" channel="beinsports2.tr">
     <title lang="tr">Maç Başlıyor</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="beinsports2.tr">
+  <programme start="20261220160100 +0000" stop="20261220180100 +0000" channel="beinsports2.tr">
     <title lang="tr">Muğlaspor - A. Keçiörengücü</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261220180100 +0000" stop="20261220194400 +0000" channel="beinsports2.tr">
+  <programme start="20261220180200 +0000" stop="20261220194500 +0000" channel="beinsports2.tr">
     <title lang="tr">İstanbulspor - Sivasspor</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261220194500 +0000" stop="20261220214500 +0000" channel="beinsports2.tr">
+  <programme start="20261220194600 +0000" stop="20261220214600 +0000" channel="beinsports2.tr">
     <title lang="tr">Igdır FK - Vanspor FK</title>
     <category lang="tr">Sports</category>
   </programme>
@@ -116,7 +120,11 @@
     <title lang="tr">Brighton - Ipswich</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220161900 +0000" channel="beinsports3.tr">
+  <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="beinsports3.tr">
+    <title lang="tr">Premier League National Pride</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261220160100 +0000" stop="20261220161900 +0000" channel="beinsports3.tr">
     <title lang="tr">Premier League National Pride</title>
     <category lang="tr">Sports</category>
   </programme>
