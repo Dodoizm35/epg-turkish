@@ -48,16 +48,8 @@
     <title lang="tr">A. Keçiörengücü - Mardin 1969</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="beinsports2.tr">
-    <title lang="tr">Sivasspor - F. Karagümrük</title>
-    <category lang="tr">Sports</category>
-  </programme>
   <programme start="20261225180000 +0000" stop="20261225194400 +0000" channel="beinsports2.tr">
     <title lang="tr">Sivasspor - F. Karagümrük</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261225194500 +0000" stop="20261225204500 +0000" channel="beinsports2.tr">
-    <title lang="tr">Pendikspor - Muğlaspor</title>
     <category lang="tr">Sports</category>
   </programme>
   <programme start="20261225194500 +0000" stop="20261225214500 +0000" channel="beinsports2.tr">
@@ -72,10 +64,6 @@
     <title lang="tr">Brighton - Ipswich</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261225073000 +0000" stop="20261225083000 +0000" channel="beinsports3.tr">
-    <title lang="tr">Nott&#x27;m Forest - Everton</title>
-    <category lang="tr">Sports</category>
-  </programme>
   <programme start="20261225073000 +0000" stop="20261225091400 +0000" channel="beinsports3.tr">
     <title lang="tr">Nott&#x27;m Forest - Everton</title>
     <category lang="tr">Sports</category>
@@ -84,28 +72,12 @@
     <title lang="tr">Sunderland - C. Palace</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261225091500 +0000" stop="20261225101500 +0000" channel="beinsports3.tr">
-    <title lang="tr">Sunderland - C. Palace</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261225091600 +0000" stop="20261225101600 +0000" channel="beinsports3.tr">
-    <title lang="tr">Sunderland - C. Palace</title>
-    <category lang="tr">Sports</category>
-  </programme>
   <programme start="20261225091600 +0000" stop="20261225110200 +0000" channel="beinsports3.tr">
     <title lang="tr">Sunderland - C. Palace</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261225110300 +0000" stop="20261225120300 +0000" channel="beinsports3.tr">
-    <title lang="tr">Arsenal - Man Utd</title>
-    <category lang="tr">Sports</category>
-  </programme>
   <programme start="20261225110300 +0000" stop="20261225124500 +0000" channel="beinsports3.tr">
     <title lang="tr">Arsenal - Man Utd</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261225124600 +0000" stop="20261225134600 +0000" channel="beinsports3.tr">
-    <title lang="tr">Chelsea - Aston Villa</title>
     <category lang="tr">Sports</category>
   </programme>
   <programme start="20261225124600 +0000" stop="20261225143200 +0000" channel="beinsports3.tr">
@@ -116,36 +88,20 @@
     <title lang="tr">Brentford - Newcastle</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261225143300 +0000" stop="20261225161800 +0000" channel="beinsports3.tr">
+  <programme start="20261225143400 +0000" stop="20261225161900 +0000" channel="beinsports3.tr">
     <title lang="tr">Brentford - Newcastle</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261225161900 +0000" stop="20261225171900 +0000" channel="beinsports3.tr">
+  <programme start="20261225162000 +0000" stop="20261225180400 +0000" channel="beinsports3.tr">
     <title lang="tr">Man City - Hull City</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261225161900 +0000" stop="20261225180400 +0000" channel="beinsports3.tr">
-    <title lang="tr">Man City - Hull City</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261225180500 +0000" stop="20261225190500 +0000" channel="beinsports3.tr">
-    <title lang="tr">Leeds - Fulham</title>
     <category lang="tr">Sports</category>
   </programme>
   <programme start="20261225180500 +0000" stop="20261225195200 +0000" channel="beinsports3.tr">
     <title lang="tr">Leeds - Fulham</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261225195300 +0000" stop="20261225205300 +0000" channel="beinsports3.tr">
-    <title lang="tr">Premier League National Pride</title>
-    <category lang="tr">Sports</category>
-  </programme>
   <programme start="20261225195300 +0000" stop="20261225200400 +0000" channel="beinsports3.tr">
     <title lang="tr">Premier League National Pride</title>
-    <category lang="tr">Sports</category>
-  </programme>
-  <programme start="20261225200500 +0000" stop="20261225210500 +0000" channel="beinsports3.tr">
-    <title lang="tr">Premier League Maç Özetleri</title>
     <category lang="tr">Sports</category>
   </programme>
   <programme start="20261225200500 +0000" stop="20261225220500 +0000" channel="beinsports3.tr">
@@ -180,7 +136,11 @@
     <title lang="tr">US Oberlauterbach - Strasbourg</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261225143400 +0000" stop="20261225161400 +0000" channel="beinsports4.tr">
+  <programme start="20261225143400 +0000" stop="20261225153400 +0000" channel="beinsports4.tr">
+    <title lang="tr">Lannion - Le Mans</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261225143500 +0000" stop="20261225161400 +0000" channel="beinsports4.tr">
     <title lang="tr">Lannion - Le Mans</title>
     <category lang="tr">Sports</category>
   </programme>
@@ -188,11 +148,11 @@
     <title lang="tr">Saint-Pierre Milizac - PSG</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225194400 +0000" channel="beinsports4.tr">
+  <programme start="20261225180000 +0000" stop="20261225194500 +0000" channel="beinsports4.tr">
     <title lang="tr">Valenciennes - Lille</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261225194500 +0000" stop="20261225202900 +0000" channel="beinsports4.tr">
+  <programme start="20261225194600 +0000" stop="20261225202900 +0000" channel="beinsports4.tr">
     <title lang="tr">Coupe De France Maç Özetleri</title>
     <category lang="tr">Sports</category>
   </programme>
