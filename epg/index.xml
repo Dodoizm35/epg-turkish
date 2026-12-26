@@ -44,11 +44,11 @@
     <title lang="tr">Maç Önü</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261226150000 +0000" stop="20261226170000 +0000" channel="beinsports2.tr">
+  <programme start="20261226150000 +0000" stop="20261226165900 +0000" channel="beinsports2.tr">
     <title lang="tr">Tottenham - Bournemouth</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261226170100 +0000" stop="20261226184400 +0000" channel="beinsports2.tr">
+  <programme start="20261226170000 +0000" stop="20261226184400 +0000" channel="beinsports2.tr">
     <title lang="tr">Manisa FK - Bandırmaspor</title>
     <category lang="tr">Sports</category>
   </programme>
@@ -96,20 +96,24 @@
     <title lang="tr">Aston Villa - Leeds</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261226143000 +0000" stop="20261226144700 +0000" channel="beinsports3.tr">
+  <programme start="20261226143000 +0000" stop="20261226153000 +0000" channel="beinsports3.tr">
     <title lang="tr">Özel Röportaj</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261226144800 +0000" stop="20261226145900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Özel Röportaj</title>
+  <programme start="20261226143000 +0000" stop="20261226145900 +0000" channel="beinsports3.tr">
+    <title lang="tr">Premier League Stories</title>
     <category lang="tr">Sports</category>
   </programme>
   <programme start="20261226150000 +0000" stop="20261226152900 +0000" channel="beinsports3.tr">
     <title lang="tr">Premier League Stories</title>
     <category lang="tr">Sports</category>
   </programme>
-  <programme start="20261226153000 +0000" stop="20261226155900 +0000" channel="beinsports3.tr">
-    <title lang="tr">Premier League Stories</title>
+  <programme start="20261226153000 +0000" stop="20261226154100 +0000" channel="beinsports3.tr">
+    <title lang="tr">Özel Röportaj</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261226154200 +0000" stop="20261226155900 +0000" channel="beinsports3.tr">
+    <title lang="tr">Özel Röportaj</title>
     <category lang="tr">Sports</category>
   </programme>
   <programme start="20261226160000 +0000" stop="20261226171900 +0000" channel="beinsports3.tr">
