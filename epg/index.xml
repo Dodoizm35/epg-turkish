@@ -16,6 +16,62 @@
     <icon src="https://i.imgur.com/mMDwBQ4.png" />
   </channel>
 
+  <programme start="20261231043000 +0000" stop="20261231061400 +0000" channel="beinsports2.tr">
+    <title lang="tr">Sarıyer - F. Karagümrük</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231061500 +0000" stop="20261231075900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Pendikspor - Kayserispor</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231094400 +0000" channel="beinsports2.tr">
+    <title lang="tr">Batman P. - E. Erokspor</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231094500 +0000" stop="20261231112900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Antalyaspor - Bodrum FK</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231113000 +0000" stop="20261231131400 +0000" channel="beinsports2.tr">
+    <title lang="tr">A. Keçiörengücü - Bursaspor</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231131500 +0000" stop="20261231145900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Mardin 1969 - Manisa FK</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231164400 +0000" channel="beinsports2.tr">
+    <title lang="tr">Boluspor - Vanspor FK</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231164500 +0000" stop="20261231165900 +0000" channel="beinsports2.tr">
+    <title lang="tr">TFF 1.Lig Haftanın Golleri</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231174600 +0000" channel="beinsports2.tr">
+    <title lang="tr">TFF 1.Lig En Güzel Goller</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231174700 +0000" stop="20261231175900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Süper Lig Yılın İstatistikleri</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231185900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Süper Lig En Güzel 100 Gol</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231190000 +0000" stop="20261231195900 +0000" channel="beinsports2.tr">
+    <title lang="tr">Premier League En Güzel Goller</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231204200 +0000" channel="beinsports2.tr">
+    <title lang="tr">Ligue 1 En Güzel Goller</title>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20261231204300 +0000" stop="20261231224300 +0000" channel="beinsports2.tr">
+    <title lang="tr">Lejyonerler</title>
+    <category lang="tr">Sports</category>
+  </programme>
   <programme start="20261231053100 +0000" stop="20261231071500 +0000" channel="beinsports3.tr">
     <title lang="tr">Coventry - Brentford</title>
     <category lang="tr">Sports</category>
